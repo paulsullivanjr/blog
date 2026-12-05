@@ -6,7 +6,7 @@ showAuthor: false
 showPagination: false
 ---
 
-[GitHub](https://github.com/paulsullivanjr)
+[Download PDF](/resume.pdf) · [GitHub](https://github.com/paulsullivanjr) · [LinkedIn](https://www.linkedin.com/in/paul-sullivan-5203a916/)
 
 Results-driven software engineer focused on delivering robust, maintainable code and solving
 complex technical challenges across the development lifecycle.
@@ -60,7 +60,7 @@ complex technical challenges across the development lifecycle.
 - **Technologies:** Elixir, Phoenix, Absinthe, GraphQL, LiveView, PostgreSQL, Docker
 
 ### Engineering Manager — Earnnest
-*2021 – 2022 · Greenville, SC*
+*2020 – 2022 · Greenville, SC*
 
 - Led the engineering team building an industry-leading financial application that helped
   Earnnest capture over 80% of the market share in its sector.

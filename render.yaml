@@ -1,0 +1,13 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: blog
+    runtime: static
+    buildCommand: >-
+      git submodule update --init --recursive &&
+      curl -sSL https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz | tar -xz hugo &&
+      ./hugo --gc --minify
+    staticPublishPath: ./public
+    envVars:
+      - key: HUGO_VERSION
+        value: 0.171.0

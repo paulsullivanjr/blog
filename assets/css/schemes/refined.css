@@ -1,0 +1,40 @@
+/* Refined scheme: warm neutral greys (stone) + one muted deep-teal accent */
+:root {
+  --color-neutral: 255, 255, 255;
+  /* Stone */
+  --color-neutral-50: 250, 250, 249;
+  --color-neutral-100: 245, 245, 244;
+  --color-neutral-200: 231, 229, 228;
+  --color-neutral-300: 214, 211, 209;
+  --color-neutral-400: 168, 162, 158;
+  --color-neutral-500: 120, 113, 108;
+  --color-neutral-600: 87, 83, 78;
+  --color-neutral-700: 68, 64, 60;
+  --color-neutral-800: 41, 37, 36;
+  --color-neutral-900: 28, 25, 23;
+  --color-neutral-950: 12, 10, 9;
+  /* Muted deep teal (accent) */
+  --color-primary-50: 240, 247, 246;
+  --color-primary-100: 219, 236, 234;
+  --color-primary-200: 183, 215, 211;
+  --color-primary-300: 140, 189, 184;
+  --color-primary-400: 92, 156, 150;
+  --color-primary-500: 61, 128, 122;
+  --color-primary-600: 45, 104, 99;
+  --color-primary-700: 37, 84, 80;
+  --color-primary-800: 31, 67, 64;
+  --color-primary-900: 26, 54, 52;
+  --color-primary-950: 14, 32, 31;
+  /* Stone */
+  --color-secondary-50: 250, 250, 249;
+  --color-secondary-100: 245, 245, 244;
+  --color-secondary-200: 231, 229, 228;
+  --color-secondary-300: 214, 211, 209;
+  --color-secondary-400: 168, 162, 158;
+  --color-secondary-500: 120, 113, 108;
+  --color-secondary-600: 87, 83, 78;
+  --color-secondary-700: 68, 64, 60;
+  --color-secondary-800: 41, 37, 36;
+  --color-secondary-900: 28, 25, 23;
+  --color-secondary-950: 12, 10, 9;
+}

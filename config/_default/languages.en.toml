@@ -3,7 +3,7 @@ label = "English"
 direction = "ltr"
 weight = 1
 
-title = "My Blog"
+title = "Paul Sullivan"
 # copyright = "Copy, _right?_ :thinking_face:"
 
 [params]
@@ -13,7 +13,7 @@ title = "My Blog"
   description = "Notes and writing."
 
 [params.author]
-  name = "paulsullivanjr"
+  name = "Paul Sullivan"
   # image = "img/author.jpg"
   headline = "Writing about code and things I learn."
   # bio = "A little bit about you"

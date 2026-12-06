@@ -15,7 +15,7 @@ title = "Paul Sullivan"
 [params.author]
   name = "Paul Sullivan"
   image = "img/author.jpg"
-  headline = "Senior software engineer — Elixir, Phoenix & Rails"
+  headline = "Senior software engineer — Elixir, Phoenix, Rails & AI/ML"
   # bio = "A little bit about you"
   links = [
   #   { email = "mailto:hello@your_domain.com" },

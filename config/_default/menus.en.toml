@@ -21,11 +21,6 @@
   weight = 20
 
 [[main]]
-  name = "Resume"
-  pageRef = "resume"
-  weight = 30
-
-[[main]]
   name = "About"
   pageRef = "about"
   weight = 40

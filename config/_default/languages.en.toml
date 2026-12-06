@@ -41,6 +41,7 @@ title = "Paul Sullivan"
   #   { kofi = "https://ko-fi.com/username" },
   #   { lastfm = "https://lastfm.com/user/username" },
     { linkedin = "https://www.linkedin.com/in/paul-sullivan-5203a916/" },
+    { email = "mailto:hello@paulsullivan.dev" },
   #   { mastodon = "https://mastodon.instance/@username" },
   #   { medium = "https://medium.com/username" },
   #   { mendeley = "https://www.mendeley.com/" },

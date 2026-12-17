@@ -147,4 +147,4 @@ What surprised me: this isn't really a model decision. It's about how many notes
 - **Long notes:** score several 512-token chunks instead of only reading the beginning.
 - **Maybe deploying the demo** so others can try it.
 
-The code for the cleaning, baselines and fine-tuning is on GitHub: [mtsamples-routing](https://github.com/paulsullivanjr/mtsamples-routing).
+The code is on GitHub: [mtsamples-routing](https://github.com/paulsullivanjr/mtsamples-routing) for the cleaning, baselines and fine-tuning, and [routing_demo](https://github.com/paulsullivanjr/routing_demo) for the Phoenix app. The fine-tuned model is on the Hugging Face Hub: [paulSC70/bioclinicalbert-mtsamples-routing](https://huggingface.co/paulSC70/bioclinicalbert-mtsamples-routing).

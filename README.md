@@ -17,6 +17,14 @@ hugo new content posts/my-post-title.md   # creates a draft
 hugo server -D                            # preview at http://localhost:1313 (includes drafts)
 ```
 
+For a post with images, make it a folder (a page bundle) and put the images next to it:
+
+```bash
+hugo new content posts/my-post-title/index.md   # then copy images into posts/my-post-title/
+```
+
+Reference them by file name in the post: `![Alt text](my-image.png)`. Use kebab-case for folders and images.
+
 Set `draft: false` in the post's front matter when it's ready, then commit and push.
 Render rebuilds and deploys automatically on every push to `main`.
 

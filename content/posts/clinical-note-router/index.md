@@ -1,7 +1,7 @@
 ---
 title: "Routing Clinical Notes to the Right Specialty"
 date: 2026-12-16
-draft: true
+draft: false
 tags: ["machine-learning", "nlp", "elixir", "phoenix", "healthcare"]
 summary: "Fine-tuning Bio_ClinicalBERT to route medical transcription notes to 9 specialties, serving it from Phoenix, and what the errors taught me."
 ---

@@ -73,7 +73,7 @@ When I read them, they were about abdominal pain, gallbladder disease and epigas
 
 My explanation: General Medicine is a *who* label. It describes the kind of doctor who wrote the note. The other specialties are *what* labels: they describe the part of the body the note is about. The model routes by *what*, because that's what the text contains.
 
-Looking at the 10 errors where the model was most confident, most looked like label disagreements rather than model mistakes. **[CHECK]: still reading these in detail.** The TF-IDF model pushed uncertain notes *into* General Medicine; the transformer pulls General Medicine notes *out* to the specialty their content matches. In a real routing system, some of those "errors" would arguably be better routing.
+Of the 10 errors where the model was most confident, 5 were General Medicine notes routed to GI, and from a first look, several others also read more like label disagreements than model mistakes. The TF-IDF model pushed uncertain notes *into* General Medicine; the transformer pulls General Medicine notes *out* to the specialty their content matches. In a real routing system, some of those "errors" would arguably be better routing.
 
 The lesson: label quality puts a ceiling on how well you can score, and the error count doesn't tell you what kind of errors you have. You have to read them.
 
@@ -123,9 +123,9 @@ The hard part is choosing what "not sure enough" means:
 - **A higher cutoff** catches more mistakes, but more notes go to a person, including many the model got right.
 - **A lower cutoff** means less checking, but more mistakes slip through.
 
-I set the rule before looking at the numbers: choose the highest cutoff that sends at most 20% of notes to review, roughly what a triage team could handle. I picked it on the validation split and kept the test set for confirmation.
+I based the rule on review capacity rather than on the numbers: choose the highest cutoff that sends at most 20% of notes to review, roughly what a triage team could handle. I applied it on the validation split, keeping the test set for a final check.
 
-**[CHECK] final cutoff: 0.90, pending the test confirmation.** On validation, a 0.90 cutoff means:
+On the validation split, my rule picked a 0.90 cutoff. That means:
 - 1 note in 5 goes to a person
 - 11 of the 17 mistakes get caught
 - the notes that are routed automatically go to the right specialty about 95% of the time
